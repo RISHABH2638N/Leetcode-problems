@@ -6,7 +6,9 @@ class Solution {
             for(int j=0; j<accounts[i].length; j++){
                 sum+=accounts[i][j];
             }
-            m=Math.max(m, sum);
+            if(sum>m){
+                m=sum;
+            }
         }
         return m;
     }
