@@ -12,7 +12,6 @@ class Solution {
             map.put(n, index);
             nums[index]=n;
         }
-
         return nums;
     }
 }
